@@ -59,7 +59,50 @@ The features below require enabling an IIIF image viewer in your application's `
 | IIIF Content Search API | An API endpoint conforming to the [IIIF Content Search API](https://iiif.io/api/search/1.0/) spec can be accessed by adding `/iiif_search` to the show page URL for issues, articles, and pages.
 
 ## Configurability
-The features that are configurable 
+The features that are configurable are the following
+
+### DERIVATIVES 
+By default, the gem will always create four extra derivatives (TIFF, JP2, PDF, and Text Extraction) for all work types.
+
+One can configure which derivatives to create by adding `include IiifPrint.model_configuration` to the application's model level:
+
+```rb
+class Book < ActiveFedora::Base
+  include IiifPrint.model_configuration(
+    derivative_service_plugins: [
+      IiifPrint::TIFFDerivativeService
+    ]
+  )
+end
+```
+
+In the example above, the only derivative the gem would create will be the TIFF.
+
+```rb
+class Book < ActiveFedora::Base
+  include IiifPrint.model_configuration(
+    derivative_service_plugins: [
+      IiifPrint::JP2DerivativeService,
+      IiifPrint::PDFDerivativeService,
+      IiifPrint::TextExtractionDerivativeService
+    ]
+  )
+end
+```
+
+In this example above, the gem will create JP2, PDF, and Text Extraction.
+
+```rb
+class Book < ActiveFedora::Base
+  include IiifPrint.model_configuration
+end
+```
+
+In this example above, the gem will fall back on all four default derivatives services.
+
+## NOTE
+In addition to all the specified derivatives services, the default `Hyrax::FileSetDerivativesService` will still run since it is responsible for things like thumbnail creation.
+
 
 
 
