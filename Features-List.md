@@ -1,5 +1,7 @@
 # Ingest & metadata:
 
+Supports IiifManifest v2 and v3.
+
 | Feature | Description |
 | ------- | ------------------- |
 | IiifPrint content models | Includes Hyrax work types for `IiifPrintTitle` (publication), `IiifPrintContainer` (microform reel or bound volume), `IiifPrintIssue`, `IiifPrintPage`, and `IiifPrintArticle`. See [Data Model](../wiki/IiifPrints-Data-Model) for more info.
