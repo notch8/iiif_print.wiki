@@ -115,3 +115,9 @@ In this example above, the gem will fall back on all four default derivatives se
 </details>
 
 
+### Metadata Properties for display in the UV
+
+<details>
+  <summary>Click to expand</summary>
+
+</details>
