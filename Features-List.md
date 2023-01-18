@@ -5,7 +5,7 @@ Supports IiifManifest v2 and v3.
 | Feature | Description |
 | ------- | ------------------- |
 | IiifPrint content models | Includes Hyrax work types for `IiifPrintTitle` (publication), `IiifPrintContainer` (microform reel or bound volume), `IiifPrintIssue`, `IiifPrintPage`, and `IiifPrintArticle`. See [Data Model](../wiki/IiifPrints-Data-Model) for more info.
-| IiifPrints metadata | In addition to Hyrax's BasicMetadata module, each model includes content-type-specific metadata fields for rich description. See [Metadata Profile](../wiki/Metadata-Profile) for more info.
+| IiifPrint's metadata | In addition to Hyrax's BasicMetadata module, each model includes content-type-specific metadata fields for rich description. See [Metadata Profile](../wiki/Metadata-Profile) for more info.
 | NDNP batch ingest | Batch ingest of files conforming to NDNP digitization specs via a command-line rake task. See the [NDNP Batch Ingest Guide](../wiki/NDNP-Batch-Ingest-Guide) for more info.
 | PDF ingest | IiifPrint supports single-item ingest (via the Hyrax UI) or batch ingest (via a command-line rake task) of issue-level PDF files. PDFs are split into component pages, OCR'd, and derivative files are created for each page. See the [PDF Batch Ingest Guide](../wiki/PDF-Batch-Ingest-Guide) for more info. 
 | TIFF image ingest | Batch ingest of page-level TIFF or JP2 files (that may not have existing ALTO or OCR files) via a command-line rake task. See the [TIFF or JP2 Batch Ingest Guide](../wiki/TIFF-or-JP2-Batch-Ingest-Guide) for more info.
