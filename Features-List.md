@@ -113,6 +113,11 @@ In this example above, the gem will fall back on all four default derivatives se
 
 <details>
   <summary>Click to expand</summary>
+Splits pdfs of configurable work types into child works. By default...
+
+At the model level, include the configuration as follows: 
+
+`include IiifPrint.model_configuration(pdf_split_child_model: GenericWork)`
 
 </details>
 
