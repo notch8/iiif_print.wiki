@@ -1,6 +1,6 @@
 # Split PDFs into child works
 
-PDF splitting is configured via IiifPrint.model_configuration on each work model. The child work model is set to use the parent's model by using `self`.
+PDF splitting is configured via `IiifPrint.model_configuration` on each work model. The child work model is set to use the parent's model by using `self`.
 
 ```
   include IiifPrint.model_configuration(
