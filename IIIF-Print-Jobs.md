@@ -10,7 +10,7 @@ PDF splitting is configured via IiifPrint.model_configuration on each work model
 
 One PDF splitter job is defined. If needed, this may be overridden by creating a new splitter job and specifying it in the model's `IiifPrint.model_configuration`.
 
-Three PDF splitter services are available. Splitting to jpg is default, but may be overridden to png or tiff in each model's `IiifPrint.model_configuration`.
+Three PDF splitter services are available. Splitting to _**jpg**_ is default, but may be overridden to _**png**_ or _**tiff**_ in each model's `IiifPrint.model_configuration`.
 
 IIIF Print leverages Hyrax's batch create job for splitting a PDF into child works, and works for both UI-based uploads as well as Bulkrax imports.
 
