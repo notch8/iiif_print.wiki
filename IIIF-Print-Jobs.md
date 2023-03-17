@@ -14,4 +14,4 @@ Three PDF splitter services are available. Splitting to _**jpg**_ is default, bu
 
 IIIF Print leverages `Hyrax::BatchCreateJob` for splitting a PDF into child works, and works for both UI-based uploads as well as Bulkrax imports.
 
-![Split PDF job](https://user-images.githubusercontent.com/17851674/225966073-7d64246e-d681-4258-825e-469f7b72a8ff.jpg)
+![Split PDF job (1)](https://user-images.githubusercontent.com/17851674/225969710-ad33934c-ae68-4714-b70b-f6943cc1f5f9.jpg)
