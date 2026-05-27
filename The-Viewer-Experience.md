@@ -84,6 +84,20 @@ The `pdf_split_child_model` / `pdf_splitter_service` / `pdf_splitter_job` keys a
 6. **App initializer** (`config/initializers/iiif_print.rb`): only the manifest/metadata config you actually want — `default_iiif_manifest_version`, `metadata_fields`, optional `sort_iiif_manifest_canvases_by`, `iiif_metadata_field_presentation_order`. Do not set splitting-specific config.
 7. **Don't let the splitting listener fire incidentally.** The engine subscribes `IiifPrint::Listener` unconditionally. On the Valkyrie path the listener only acts on PDF FileSet characterization for a parent work whose `iiif_print_config` has a splitter job. To make sure nothing splits, either:
    - skip `model_configuration` and wire the indexer/manifest decorators by hand, **or**
+```
+class NoOpSplitter
+  def self.never_split_pdfs?
+    true
+  end
+end
+
+class Book < Hyrax::Work
+  include IiifPrint.model_configuration(
+    pdf_split_child_model: Page,         # left in for some reason
+    pdf_splitter_service: NoOpSplitter
+  )
+end
+```
    - keep `model_configuration` and override `pdf_splitter_job` with a no-op (smaller diff):
 ```
 class Book < Hyrax::Work
